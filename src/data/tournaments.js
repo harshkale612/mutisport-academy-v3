@@ -1,0 +1,32 @@
+export const upcomingTournaments = [
+  {
+    title: "Elite City Football Cup",
+    sport: "Football",
+    price: "INR 800",
+    ageRange: "U12 • U16 • Open",
+    size: 24,
+    location: "Pune Turf Arena",
+    image: "https://images.pexels.com/photos/16826135/pexels-photo-16826135.jpeg?auto=compress&cs=tinysrgb&h=900&w=1600",
+    alt: "Junior footballers playing under floodlights",
+  },
+  {
+    title: "Hoops Championship Series",
+    sport: "Basketball",
+    price: "INR 700",
+    ageRange: "U14 • U18",
+    size: 16,
+    location: "Elite Indoor Court",
+    image: "https://images.pexels.com/photos/32835088/pexels-photo-32835088.jpeg?auto=compress&cs=tinysrgb&h=900&w=1600",
+    alt: "Players driving to the basket in a competitive game",
+  },
+  {
+    title: "Summer Multi-Sport League",
+    sport: "Football · Basketball · Cricket · Chess",
+    price: "INR 1200",
+    ageRange: "Ages 10–18",
+    size: 32,
+    location: "Elite Sports Arena",
+    image: "https://images.pexels.com/photos/3763864/pexels-photo-3763864.jpeg?auto=compress&cs=tinysrgb&h=900&w=1600",
+    alt: "Young athletes warming up on a multi-sport ground",
+  },
+];
